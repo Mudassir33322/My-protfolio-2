@@ -1,0 +1,122 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Cleaner font */
+}
+
+body {
+    background-color: #040b14; /* Deep dark blue/black like the image */
+    display: flex;
+}
+
+/* --- SIDEBAR --- */
+header {
+    width: 20%; /* Narrower sidebar */
+    height: 100vh;
+    background-color: #040b14; 
+    color: white;
+    position: fixed;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 1px solid #2c2f3f;
+}
+
+.uper-logo {
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+
+.uper-my {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 8px solid #2c2f3f;
+    margin-bottom: 15px;
+    margin-left: 50px;
+}
+
+.img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.uper-logo span {
+    font-weight: 600;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+/* Navigation Links */
+nav {
+    width: 100%;
+    margin-left: 30px;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+nav ul li {
+    padding: 15px 0;
+}
+
+nav ul li a {
+    color: #a8a9b4; /* Grayish text */
+    text-decoration: none;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+/* --- MAIN CONTENT & HERO --- */
+.uper-content {
+    width: 80%;
+    margin-left: 20%;
+    height: 100vh;
+    /* Replace with your actual landscape image path */
+    background-image: url("./Acesset/back.png"); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    color: white;
+    font-weight: 700;
+}
+
+.uper-typewriter {
+    font-size: 1.5rem;
+    color: white;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.uper-skill span {
+    border-bottom: 3px solid #149ddd; /* Sky blue underline like the image */
+    padding-bottom: 2px;
+}
+
+/* About Section Below the Hero */
+.main-aboutme {
+    padding: 60px 50px;
+    background-color: white; /* Contrast for the content section */
+    margin-left: 20%;
+    color: #333;
+}
